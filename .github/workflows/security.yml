@@ -34,7 +34,7 @@ jobs:
     # self-hosted runners bomb out.
     runs-on: ubuntu-latest
     steps:
-      - uses: magmamoose/chargate@9bad7f3cf05a2a17cca334cdac1fa10d29f4dea7 # v2.11.68
+      - uses: magmamoose/chargate@21a876f1911604ec9b7515c2e4385a0344662bb0 # v2.11.73
         with:
           defectdojo_url: ${{ vars.MM_DEFECTDOJO_URL }}
           defectdojo_token: ${{ secrets.MM_DEFECTDOJO_API_KEY }}
